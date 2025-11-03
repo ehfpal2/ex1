@@ -1,12 +1,16 @@
 //vite.config.js
-import{resolve} from'path'
-import{defineConfig} from'vite'
-exportdefaultdefineConfig ({  
-    build:{  
-        rollupOptions:{  
-            input:{  
-                main:resolve(__dirname,'index.html'), 
-            }, 
-        },  
-    },  
+import { resolve } from 'path'
+import { defineConfig } from 'vite'
+
+export default defineConfig({
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, 'index.html'),
+      },
+    },
+  },
+  server: {
+    port: 5173
+  }
 })
