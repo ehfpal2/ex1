@@ -2,7 +2,7 @@
 // ──────────────────────────────────────────────────────────────
 // ⚠️ 보안 주의: 프런트에서 직접 API Key 사용은 노출됩니다(학습/프로토타입 용도).
 // ──────────────────────────────────────────────────────────────
-const OPENAI_API_KEY = import.meta.env.VITE_OPENAI_KEY;
+const OPENAI_API_KEY = import.meta.env.VITE_OPENAI_API_KEY;
 
 // 뷰 엘리먼트
 const viewHome   = document.getElementById("view-home");
@@ -280,7 +280,7 @@ function appendMsg(role, text) {
 
 async function askGPT(userText) {
   if (!OPENAI_API_KEY) {
-    appendMsg("bot", "환경변수 VITE_OPENAI_KEY가 설정되어 있지 않습니다. .env를 확인해주세요.");
+    appendMsg("bot", "환경변수 VITE_OPENAI_API_KEY가 설정되어 있지 않습니다. .env를 확인해주세요.");
     return;
   }
   appendMsg("user", userText);
