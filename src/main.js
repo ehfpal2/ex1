@@ -280,7 +280,7 @@ function appendMsg(role, text) {
 
 async function askGPT(userText) {
   if (!OPENAI_API_KEY) {
-    appendMsg("bot", "환경변수 VITE_OPENAI_API_KEY가 설정되어 있지 않습니다. .env를 확인해주세요.");
+    appendMsg("bot", "환경변수 VITE_OPENAI_KEY가 설정되어 있지 않습니다. .env를 확인해주세요.");
     return;
   }
   appendMsg("user", userText);
